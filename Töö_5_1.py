@@ -109,8 +109,8 @@ def square(a):
     return umbermoot, pindala, diagonaal
 
 
-print(square(4))    # õige: (16, 16, 5.66)
-print(square(10))   # õige: (40, 100, 14.14)
+print(square(4))   
+print(square(10))   
 
 
 # Ülesanne 6. Celsius ja Fahrenheit
@@ -118,9 +118,9 @@ def celsius_to_fahrenheit(c):
     return c * 9 / 5 + 32
 
 
-print(celsius_to_fahrenheit(100))   # õige: 212.0
-print(celsius_to_fahrenheit(0))     # õige: 32.0
-print(celsius_to_fahrenheit(37))    # õige: 98.6
+print(celsius_to_fahrenheit(100))  
+print(celsius_to_fahrenheit(0))    
+print(celsius_to_fahrenheit(37))    
 
 
 # Ülesanne 11. Pangahoius
@@ -131,8 +131,8 @@ def bank(a, years):
     return round(summa, 2)
 
 
-print(bank(1000, 3))   # õige: 1331.0
-print(bank(500, 2))    # õige: 605.0
+print(bank(1000, 3))   
+print(bank(500, 2))    
 
 
 # Ülesanne 14. Faktoriaal
@@ -143,9 +143,9 @@ def factorial(n):
     return tulemus
 
 
-print(factorial(5))   # õige: 120
-print(factorial(0))   # õige: 1
-print(factorial(3))   # õige: 6
+print(factorial(5))   
+print(factorial(0))   
+print(factorial(3))   
 
 
 # Ülesanne 16. Palindroom
@@ -153,6 +153,6 @@ def is_palindrome(s):
     return s == s[::-1]
 
 
-print(is_palindrome("Aias sadas saia"))   # õige: True
-print(is_palindrome("Tere"))              # õige: False
-print(is_palindrome("Kajak"))             # õige: True
+print(is_palindrome("Aias sadas saia"))   
+print(is_palindrome("Tere"))              
+print(is_palindrome("Kajak"))           
